@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.example</groupId>
+    <artifactId>cases-to-fix</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>1-beginner/B1-online-shop</module>
+        <module>1-beginner/B2-promo-codes</module>
+        <module>1-beginner/B3-user-directory</module>
+        <module>1-beginner/B4-store-checkout</module>
+        <module>1-beginner/B5-meeting-rooms</module>
+        <module>1-beginner/B6-newsletter</module>
+        <module>1-beginner/B7-product-search</module>
+        <module>1-beginner/B8-courier-quotes</module>
+        <module>1-beginner/B9-warehouse</module>
+        <module>1-beginner/B10-customer-onboarding</module>
+        <module>1-beginner/B11-support-tickets</module>
+        <module>1-beginner/B12-budget-shares</module>
+        <module>2-intermediate/I1-blog</module>
+        <module>2-intermediate/I2-batch-transfers</module>
+        <module>2-intermediate/I3-payment-reminders</module>
+        <module>2-intermediate/I4-billing</module>
+        <module>2-intermediate/I5-subscriptions</module>
+        <module>2-intermediate/I6-catalog</module>
+        <module>2-intermediate/I7-shipments</module>
+        <module>2-intermediate/I8-direct-debits</module>
+        <module>2-intermediate/I9-leave-balance</module>
+        <module>2-intermediate/I10-registrations</module>
+        <module>2-intermediate/I11-invoice-portal</module>
+        <module>2-intermediate/I12-store-locator</module>
+        <module>2-intermediate/I13-medical-appointments</module>
+        <module>2-intermediate/I14-sales-reports</module>
+        <module>2-intermediate/I15-parts-catalog</module>
+        <module>3-expert/E1-ticketing</module>
+        <module>3-expert/E2-order-events</module>
+        <module>3-expert/E3-payments</module>
+        <module>3-expert/E4-multi-tenant-documents</module>
+        <module>3-expert/E5-customer-records</module>
+        <module>3-expert/E6-cart-platform</module>
+        <module>3-expert/E7-trip-booking</module>
+        <module>3-expert/E8-project-board</module>
+    </modules>
+</project>
